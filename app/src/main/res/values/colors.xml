@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="zel_background">#FF0A0E1A</color>
+    <color name="zel_surface">#FF121826</color>
+    <color name="zel_neon_green">#FF00E5A0</color>
+</resources>

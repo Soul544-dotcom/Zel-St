@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      Local Material3-style shell so the app does not need the View-based
+      com.google.android.material dependency. Compose paints the actual UI.
+    -->
+    <style name="Theme.Material3.DayNight.NoActionBar" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/zel_background</item>
+        <item name="android:statusBarColor">@color/zel_background</item>
+        <item name="android:navigationBarColor">@color/zel_background</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

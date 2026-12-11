@@ -1,0 +1,17 @@
+# Node / Next.js
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+
+# Android / Gradle
+app/build/
+.gradle/
+local.properties
+*.apk
+*.aab
+
+# Env
+.env
+.env.local
